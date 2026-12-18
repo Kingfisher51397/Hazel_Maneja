@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b2675">
+<title>Hazel Maneja ✦ Purple Dreams</title>
+<style>
+:root{--ink:#32194d;--deep:#40205f;--violet:#7043a0;--lav:#cdb5f0;--pink:#f5dff4;--cream:#fffaff;--muted:#78668b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbf7ff;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:5;background:#fffaffeb;backdrop-filter:blur(12px);border-bottom:1px solid #eadcf8;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px}.logo{font:800 13px Arial;letter-spacing:2px;color:#68418e}.nav{display:flex;gap:22px;font:13px Arial;color:#72558f}.nav a:hover{color:#b16cb4}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:80px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 20%,#f9e6fa 0 10%,transparent 35%),radial-gradient(ellipse at 85% 75%,#d8c4f4 0 12%,transparent 38%),linear-gradient(140deg,#fdf9ff,#e9dcfa 55%,#f8e8f6)}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#a17ac7;font-size:42px;opacity:.55}.hero:before{left:12%;top:18%}.hero:after{right:13%;bottom:18%}
+.hero-inner{max-width:760px;position:relative}.eyebrow{font:700 11px Arial;letter-spacing:4px;text-transform:uppercase;color:#8b60aa}.hero h1{font-size:clamp(58px,11vw,112px);line-height:.9;letter-spacing:-5px;color:#49276b;margin:22px 0}.hero h1 span{font-style:italic;color:#9568b9}.hero p{max-width:550px;margin:25px auto;color:#725d86;line-height:1.9;font-size:17px}.pill{display:inline-block;padding:14px 25px;border-radius:30px;background:#56317a;color:white;font:700 12px Arial;letter-spacing:1px;box-shadow:0 10px 25px #56317a35;transition:.25s}.pill:hover{transform:translateY(-3px);background:#8055a8}
+.float{font-size:26px;position:absolute;animation:drift 4s ease-in-out infinite}.f1{left:8%;top:46%}.f2{right:9%;top:28%;animation-delay:1s}.f3{right:20%;bottom:10%;animation-delay:2s}@keyframes drift{50%{transform:translateY(-13px) rotate(8deg)}}
+main{max-width:1050px;margin:auto;padding:75px 22px}.section{margin:0 0 85px;scroll-margin-top:90px}.section-head{text-align:center;margin-bottom:30px}.section h2{font-size:clamp(32px,5vw,48px);color:#4d2a70;margin:10px 0}.sub{font:14px Arial;color:var(--muted);line-height:1.8}
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:25px;align-items:stretch}.profile-art{min-height:270px;border-radius:26px;background:linear-gradient(200deg,#d8c2f1,#f8dff1);display:grid;place-items:center;font-size:90px;box-shadow:inset 0 0 0 1px #fff9}.paper{background:white;border:1px solid #eadcf5;border-radius:26px;padding:32px;line-height:1.9;box-shadow:0 12px 35px #5c367b0d}.paper strong{color:#70439a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{background:#fff;border:1px solid #ecdef7;border-radius:22px;padding:25px;min-height:190px;box-shadow:0 12px 30px #5c367b0b;transition:.25s}.tile:hover{transform:translateY(-5px);box-shadow:0 17px 35px #5c367b18}.emoji{font-size:30px}.tile h3{color:#68418e;margin:15px 0 8px}.tile p{font:14px/1.8 Arial;color:#78668b;margin:0}
+.dream{background:linear-gradient(135deg,#432260,#7951a3);border-radius:30px;padding:clamp(30px,6vw,58px);color:#fff;text-align:center;box-shadow:0 18px 40px #45246528}.dream h2{color:#fff}.dream p{max-width:680px;margin:15px auto 0;line-height:1.9;color:#f0e6fa}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery div{min-height:170px;border-radius:22px;display:grid;place-items:center;font-size:42px;background:linear-gradient(200deg,#eadcfb,#f9e6f4)JPG;border:1px solid white}.gallery div:nth-child(2){background:linear-gradient(200deg,#d7c4f3,#f5dff4)JPG}.gallery div:nth-child(3){background:linear-gradient(200deg,#f5dff4,#e3d4fa)JPG} 
+<section class=my-profile">
+.contact{text-align:center;background:#fff;border:1px solid #eadcf5;border-radius:25px;padding:35px}.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.socials a{border:1px solid #dfccef;border-radius:30px;padding:11px 17px;color:#70439a;font:12px Arial}.socials a:hover{background:#f2e9fc}
+footer{text-align:center;padding:28px 15px;background:#382052;color:#eadcf8;font:12px Arial;letter-spacing:1px}
+@media(max-width:700px){.nav{gap:11px;font-size:11px}.about{grid-template-columns:1fr}.profile-art{min-height:190px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.hero h1{letter-spacing:-3px}.f1{left:5%}.f2{right:5%}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <a class="logo" href="#home">✦ HAZEL MANEJA</a>
+ <nav class="nav"><a href="#about">About</a><a href="#favorites">Favorites</a><a href="#dreams">Dreams</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+</header>
+<section class="hero" id="home">
+ <span class="float f1">✿</span><span class="float f2">🦋</span><span class="float f3">✧</span>
+ <div class="hero-inner">
+  <div class="eyebrow">A little corner of the internet</div>
+  <h1>Hazel <span>Maneja</span></h1>
+  <p>Welcome to my purple world — a place for lovely memories, big dreams, creativity, and a little sparkle in every ordinary day.</p>
+  <a class="pill" href="#about">DISCOVER MY WORLD ↓</a>
+ </div>
+</section>
+<main>
+ <section class="section" id="about">
+  <div class="section-head">
+    <div class="eyebrow">Get to know me</div>
+    <h2>Hello, lovely people ♡</h2></div> 
+    <h2>ME</h2>
+
+  <div class="about">
+   <!-- <div class="profile-art" aria-label="Decorative purple flowers">💜 🌷 🦋</div> -->
+    <img src="profile.jpeg"alt="My Gallery"width="200">
+   <div class="paper"><p>Hi! I'm <strong>Hazel Maneja</strong>. Thank you for visiting my personal webpage!</p><p>This is my own little space where I can share a bit about myself, the things I enjoy, and the goals that inspire me. I believe that life is a journey of learning, growing, and becoming a better person each day.</p><p><strong>My little reminder:</strong> Be gentle with yourself, stay curious, and never stop dreaming.</p></div>
+  </div>
+ </section>
+ <section class="section" id="favorites">
+  <div class="section-head"><div class="eyebrow">A few things I adore</div><h2>My favorites</h2><p class="sub">Little things that add color to my days.</p></div>
+  <div class="grid">
+   <article class="tile"><div class="emoji">💜</div><h3>Purple aesthetic</h3><p>Lavender shades, dreamy details, and pretty designs that feel magical.</p></article>
+   <article class="tile"><div class="emoji">🎧</div><h3>Music & moments</h3><p>Enjoying music, making memories, and finding joy in simple moments.</p></article>
+   <article class="tile"><div class="emoji">🌸</div><h3>Creativity</h3><p>Expressing ideas, trying new things, and turning imagination into something lovely.</p></article>
+   <article class="tile"><div class="emoji">📚</div><h3>Learning</h3><p>Growing through lessons, experiences, and every new opportunity.</p></article>
+   <article class="tile"><div class="emoji">🫶</div><h3>Friendship</h3><p>Appreciating the people who bring laughter, support, and kindness.</p></article>
+   <article class="tile"><div class="emoji">🦋</div><h3>Personal growth</h3><p>Becoming more confident, thoughtful, and true to who I am.</p></article>
+  </div>
+ </section>
+ <section class="section" id="dreams">
+  <div class="dream"><div class="eyebrow" style="color:#e6cff8">My future, my purpose</div><h2>A heart for helping others</h2><p>One of my dreams is to become a <strong>social worker</strong>. I hope to listen to people, support families and communities, and help others feel respected and valued. I want my future work to be guided by compassion, patience, and a desire to make a positive difference.</p><p>Every small step today brings me closer to the person I hope to become. ✨</p></div>
+ </section>
+ <section class="section" id="gallery">
+  <div class="section-head"><div class="eyebrow">Little pieces of inspiration</div><h2>My gallery</h2><p class="sub">A decorative space ready for your favorite photos and memories.</p></div>
+  <div class="gallery"><div><img src="1.jpeg" width="150px"></div><div><img src="2.jpeg" width="150px"></div><div><img src="3.jpeg" width="150px"></div></div>
+ </section>
+ <section class="section" id="contact">
+  <div class="contact"><div class="eyebrow">Let's stay connected</div><h2>Thanks for stopping by!</h2><p class="sub">This page is a little reflection of me. Keep spreading kindness and sharing your light.</p><div class="socials"><a href="#home">Back to top ↑</a><a href="mailto:">Email me</a></div></div>
+ </section>
+</main>
+<footer>MADE WITH ♡ FOR HAZEL MANEJA · KEEP DREAMING ✦</footer>
+</body>
+</html>
